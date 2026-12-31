@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logistik KSR PMI Unit UNY</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <header class="bg-red-700 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <img src="assets/logo-ksr.png" alt="Logo KSR" class="h-10 w-10 bg-white rounded-full p-1 object-contain" onerror="this.style.display='none'">
+        <div>
+          <h1 class="font-bold text-lg leading-tight">Logistik KSR PMI</h1>
+          <p class="text-xs text-red-100">Unit UNY • Periode 2026</p>
+        </div>
+      </div>
+      
+      <nav class="flex items-center space-x-4">
+        <a href="#katalog" class="hidden sm:inline-block text-sm font-medium hover:text-red-200 transition">Katalog</a>
+        <a href="#form-pinjam" class="hidden sm:inline-block text-sm font-medium hover:text-red-200 transition">Ajukan Pinjam</a>
+        <a href="#cek-status" class="hidden sm:inline-block text-sm font-medium hover:text-red-200 transition">Cek Status</a>
+        <a href="login.html" class="bg-white text-red-700 px-4 py-1.5 rounded-lg text-sm font-bold shadow hover:bg-gray-100 transition flex items-center gap-2">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span>Login Admin</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-red-700 to-red-600 text-white py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-3">Sistem Inventaris & Peminjaman Logistik</h2>
+      <p class="text-red-100 text-sm sm:text-base max-w-2xl mx-auto mb-6">
+        Layanan peminjaman alat operasional serta permintaan barang habis pakai dan obat-obatan untuk kegiatan internal KSR PMI maupun pihak eksternal.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#form-pinjam" class="bg-white text-red-700 px-6 py-2.5 rounded-lg font-bold shadow hover:bg-gray-100 transition">
+          <i class="fa-solid fa-file-signature mr-1"></i> Ajukan Peminjaman
+        </a>
+        <a href="#katalog" class="border border-white text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-red-800 transition">
+          <i class="fa-solid fa-boxes-stacked mr-1"></i> Lihat Katalog Alat
+        </a>
+      </div>
