@@ -1,0 +1,127 @@
+/* =========================================================
+   STYLE.CSS - LOGISTIK KSR PMI UNIT UNY
+   Melengkapi Tailwind CSS (CDN) & Optimasi Cetak LPJ
+   ========================================================= */
+
+/* 1. Pengaturan Umum & Transisi Halus */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 2. Custom Scrollbar (Rapi di Desktop & Tabel) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* 3. Animasi Muncul Halus untuk Tab / Konten */
+.tab-content {
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 4. Optimasi Tabel di Dashboard Mobile */
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 5. Aturan Khusus Cetak Dokumen / Save PDF (cetak-lpj.html) */
+@media print {
+  /* Margin kertas standar A4 */
+  @page {
+    size: A4 portrait;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+
+  /* Sembunyikan navigasi, tombol, dan kontrol non-dokumen */
+  .no-print,
+  header,
+  nav,
+  aside,
+  button {
+    display: none !important;
+  }
+
+  /* Reset tampilan halaman agar bersih hitam-putih */
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: "Times New Roman", Times, serif !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 12pt;
+  }
+
+  /* Hilangkan bayangan & padding berlebih di container dokumen */
+  .shadow-md,
+  .shadow-sm,
+  .shadow {
+    box-shadow: none !important;
+  }
+
+  /* Pastikan tabel LPJ tegas dan tidak terpotong di tengah baris */
+  table,
+  .lpj-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: auto;
+  }
+
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  th,
+  td,
+  .lpj-table th,
+  .lpj-table td {
+    border: 1px solid #000000 !important;
+    padding: 6px 8px !important;
+    color: #000000 !important;
+  }
+
+  th {
+    background-color: #f3f4f6 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Tampilkan teks asli link jika dicetak (opsional) */
+  a {
+    color: #000000 !important;
+    text-decoration: none !important;
+  }
+}
